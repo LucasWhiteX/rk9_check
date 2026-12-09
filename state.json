@@ -5,7 +5,8 @@
     "opens_at": "2026-12-02T06:00:00+00:00"
   },
   "pokemon-euic-2027": {
-    "announced": true
+    "announced": true,
+    "open_sent": true
   },
   "pokemon-gdansk-2027": {
     "announced": true,
